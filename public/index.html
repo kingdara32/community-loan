@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Community Loan</title>
 <style>
-:root{--r1:#5a0a12;--r2:#9b0d14;--gold:#f2b84b;--bg:#f4f4f8;--ink:#1f2937;--mute:#6b7280;--g:linear-gradient(135deg,var(--r1),var(--r2))}
+:root{--r1:#341539;--r2:#341539;--gold:#f2b84b;--bg:#f4f4f8;--ink:#1f2937;--mute:#6b7280;--g:linear-gradient(135deg,var(--r1),var(--r2))}
 *{box-sizing:border-box}body{margin:0;background:#ddd;font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink)}
 #app{max-width:480px;min-height:100vh;margin:auto;background:var(--bg);position:relative;padding-bottom:88px}
 .hd{background:var(--g);color:#fff;padding:18px 16px;text-align:center;font-weight:700;letter-spacing:.04em;position:relative}
@@ -20,7 +20,7 @@ input:disabled,select:disabled{color:#111;-webkit-text-fill-color:#111;opacity:1
 .err{color:#b91c1c;font-size:14px;min-height:20px}.ok{color:#15803d}
 .hero{background:var(--g);color:#fff;text-align:center;padding:44px 24px;border-radius:0 0 18px 18px;font-size:20px;font-weight:600;line-height:1.4}
 .row{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-bottom:1px solid #eee;cursor:pointer}.row:last-child{border:0}
-.tag{font-size:12px;font-weight:700;padding:5px 10px;border-radius:8px;background:#fde8d8;color:#9b1c1c}.tag.done{background:#dcfce7;color:#166534}
+.tag{font-size:12px;font-weight:700;padding:5px 10px;border-radius:8px;background:#ece3ef;color:#341539}.tag.done{background:#dcfce7;color:#166534}
 nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:var(--g);display:flex;gap:8px;padding:10px 10px calc(10px + env(safe-area-inset-bottom,0px))}
 nav button{flex:1;background:#fff;border:2px solid transparent;border-radius:12px;padding:10px 0;font:600 13px inherit;color:#333}nav .on{color:var(--r2);border-color:var(--r2)}
 .faq b{display:block;margin-bottom:6px;font-size:15px}.faq p{margin:0;color:var(--mute);font-size:14px;line-height:1.5}
@@ -41,7 +41,7 @@ canvas{width:100%;height:260px;background:#e5e7eb;border:2px dashed #9ca3af;touc
 .t3{grid-column:2;grid-row:1/3;background-image:url(img/home-3.jpg),url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjIgMjM5IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PHJlY3Qgd2lkdGg9IjIyMiIgaGVpZ2h0PSIyMzkiIGZpbGw9IiNlNmNmY2QiLz48Y2lyY2xlIGN4PSIxNzAiIGN5PSI0MCIgcj0iNjAiIGZpbGw9IiNmZmZmZmYzMyIvPgo8cGF0aCBkPSJNNTYgMTEyIGEyNCAyNiAwIDAgMSA0OCAwIHoiIGZpbGw9IiMyYjIzMjAiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjExNCIgcj0iMjEiIGZpbGw9IiNjOThiNjMiLz48cGF0aCBkPSJNNTggMTA2IGEyMyAyMiAwIDAgMSA0NCAwIHEtMjIgLTEwIC00NCAweiIgZmlsbD0iIzJiMjMyMCIvPgo8Y2lyY2xlIGN4PSI3MyIgY3k9IjExNCIgcj0iMi4yIiBmaWxsPSIjMmIyMzIwIi8+PGNpcmNsZSBjeD0iODciIGN5PSIxMTQiIHI9IjIuMiIgZmlsbD0iIzJiMjMyMCIvPjxwYXRoIGQ9Ik03MyAxMjMgcTcgNiAxNCAwIiBzdHJva2U9IiM3YTNmMjIiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxyZWN0IHg9IjUyIiB5PSIxMzgiIHdpZHRoPSI1NiIgaGVpZ2h0PSI3MCIgcng9IjIyIiBmaWxsPSIjZmZmIi8+CjxlbGxpcHNlIGN4PSIxNTAiIGN5PSIxMDgiIHJ4PSIyNiIgcnk9IjMwIiBmaWxsPSIjMmIyMzIwIi8+PGNpcmNsZSBjeD0iMTUwIiBjeT0iMTEwIiByPSIyMCIgZmlsbD0iI2U4YjQ4YSIvPjxwYXRoIGQ9Ik0xMzAgMTA0IGEyMCAyMCAwIDAgMSA0MCAwIHEtMjAgLTggLTQwIDB6IiBmaWxsPSIjMmIyMzIwIi8+CjxjaXJjbGUgY3g9IjE0NCIgY3k9IjExMCIgcj0iMi4yIiBmaWxsPSIjMmIyMzIwIi8+PGNpcmNsZSBjeD0iMTU2IiBjeT0iMTEwIiByPSIyLjIiIGZpbGw9IiMyYjIzMjAiLz48cGF0aCBkPSJNMTQ0IDExOSBxNiA1IDEyIDAiIHN0cm9rZT0iI2E1NTgzYSIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHJlY3QgeD0iMTI0IiB5PSIxMzQiIHdpZHRoPSI1OCIgaGVpZ2h0PSI3NiIgcng9IjIyIiBmaWxsPSIjNGY5ZDYyIi8+CjxwYXRoIGQ9Ik04OCAxNzAgaDUwIGw2IDI4IGgtNjJ6IiBmaWxsPSIjY2ZkNWRmIiBzdHJva2U9IiM4YTkzYTMiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjgyIiB5PSIxOTgiIHdpZHRoPSI2NiIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iIzhhOTNhMyIvPgo8cmVjdCB4PSIwIiB5PSIyMDQiIHdpZHRoPSIyMjIiIGhlaWdodD0iMzUiIGZpbGw9IiNlOWQzYjMiLz48L3N2Zz4=)}.t4{grid-column:1/3;background-image:url(img/home-4.jpg),url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggMTcwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PHJlY3Qgd2lkdGg9IjQ0OCIgaGVpZ2h0PSIxNzAiIGZpbGw9IiNkNWU0Y2YiLz48Y2lyY2xlIGN4PSI0MDAiIGN5PSIyMCIgcj0iODAiIGZpbGw9IiNmZmZmZmYzMyIvPjxyZWN0IHg9IjAiIHk9IjEzOCIgd2lkdGg9IjQ0OCIgaGVpZ2h0PSIzMiIgZmlsbD0iI2MzZDhiYiIvPgo8cmVjdCB4PSIxNTgiIHk9Ijc2IiB3aWR0aD0iNjYiIGhlaWdodD0iNzAiIHJ4PSIxMiIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuNyIgc3Ryb2tlPSIjN2Q5YThmIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIxNjYiIHk9IjY2IiB3aWR0aD0iNTAiIGhlaWdodD0iMTIiIHJ4PSI0IiBmaWxsPSIjOWFhOWEwIi8+CjxlbGxpcHNlIGN4PSIxOTEiIGN5PSIxMzQiIHJ4PSIyNCIgcnk9IjciIGZpbGw9IiNmMmI4NGIiLz48ZWxsaXBzZSBjeD0iMTkxIiBjeT0iMTIyIiByeD0iMjQiIHJ5PSI3IiBmaWxsPSIjZjdjYjZiIi8+PGVsbGlwc2UgY3g9IjE5MSIgY3k9IjExMCIgcng9IjI0IiByeT0iNyIgZmlsbD0iI2YyYjg0YiIvPjxlbGxpcHNlIGN4PSIxOTEiIGN5PSI5OCIgcng9IjIyIiByeT0iNiIgZmlsbD0iI2Y3Y2I2YiIvPgo8cGF0aCBkPSJNMTkxIDc2IFYzOCIgc3Ryb2tlPSIjM2Y4YTRlIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xOTEgNTIgQzE3MCA1MCAxNjAgMzYgMTYyIDI0IEMxODAgMjQgMTkyIDM2IDE5MSA1MnoiIGZpbGw9IiM0ZmE1NjEiLz48cGF0aCBkPSJNMTkxIDQ0IEMyMTAgNDIgMjIyIDMwIDIyMCAxOCBDMjAyIDE4IDE5MCAzMCAxOTEgNDR6IiBmaWxsPSIjNjZiODc3Ii8+CjxwYXRoIGQ9Ik0yNjIgOTIgTDMxOCA0NiBMMzc0IDkyeiIgZmlsbD0iIzZiN2E4ZCIvPjxyZWN0IHg9IjI3NCIgeT0iOTAiIHdpZHRoPSI4OCIgaGVpZ2h0PSI1NiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOWFhNWI4IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzA0IiB5PSIxMDgiIHdpZHRoPSIyNCIgaGVpZ2h0PSIzOCIgcng9IjMiIGZpbGw9IiM4YTRiMmEiLz48cmVjdCB4PSIyODIiIHk9IjEwMiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSIjY2ZlM2Y1Ii8+PHJlY3QgeD0iMzM4IiB5PSIxMDIiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iI2NmZTNmNSIvPjxyZWN0IHg9IjMzNiIgeT0iNTgiIHdpZHRoPSIxMiIgaGVpZ2h0PSIyMiIgZmlsbD0iIzZiN2E4ZCIvPgo8Y2lyY2xlIGN4PSI0MDUiIGN5PSIxMTIiIHI9IjE2IiBmaWxsPSIjZjJiODRiIi8+PHRleHQgeD0iNDA1IiB5PSIxMTgiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCI+4oKxPC90ZXh0Pjwvc3ZnPg==)}
 .t1{grid-column:1;grid-row:1}.t2{grid-column:1;grid-row:2}
 .tagline{text-align:center;color:#9aa5b8;font-weight:600;font-size:13px;margin:18px 0 8px}
-.ring{width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#b3121b,#7a0c14);border:3px solid #ffffff66;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none}.ring b{font-size:28px}.ring small{font-size:11px;opacity:.85}
+.ring{width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#341539,#341539);border:3px solid #ffffff66;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none}.ring b{font-size:28px}.ring small{font-size:11px;opacity:.85}
 .pill{flex:1;background:#ffffff26;border-radius:10px;padding:14px;text-align:center;font-weight:700;cursor:pointer}
 .ic{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
 .ni{font-size:18px;line-height:1.3}nav button{line-height:1.2}
@@ -57,25 +57,25 @@ canvas{width:100%;height:260px;background:#e5e7eb;border:2px dashed #9ca3af;touc
 .loanhero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#00000090,#00000010 60%)}
 .lh-badge{position:absolute;left:16px;bottom:44px;background:#fff;color:#1d4ed8;font-weight:800;font-size:13px;padding:8px 14px;border-radius:99px;z-index:1;box-shadow:0 2px 6px #0003}
 .lh-bubble{position:absolute;right:14px;top:16px;background:#fff;color:#111;font-weight:800;font-size:14px;line-height:1.25;padding:10px 14px;border-radius:14px 14px 4px 14px;max-width:60%;z-index:1;box-shadow:0 2px 6px #0003}
-.amtbig{width:100%;text-align:center;border:2px solid #eecfa8;background:#fffaf1;outline:0;border-radius:10px;padding:8px 0;font-size:32px;font-weight:800;color:#7a0c14;font-family:Georgia,serif;-moz-appearance:textfield}.amtbig:focus{border-color:#9b0d14}.amtbig::-webkit-outer-spin-button,.amtbig::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}.amthint{font-size:11px;color:#b08a4e;margin-top:4px}
+.amtbig{width:100%;text-align:center;border:2px solid #eecfa8;background:#fffaf1;outline:0;border-radius:10px;padding:8px 0;font-size:32px;font-weight:800;color:#341539;font-family:Georgia,serif;-moz-appearance:textfield}.amtbig:focus{border-color:#341539}.amtbig::-webkit-outer-spin-button,.amtbig::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}.amthint{font-size:11px;color:#b08a4e;margin-top:4px}
 .stat3{display:flex;background:#fff;border-radius:14px;box-shadow:0 1px 4px #0001;margin:14px 0;overflow:hidden}
 .stat3>div{flex:1;text-align:center;padding:14px 4px;border-right:1px solid #eee}.stat3>div:last-child{border:0}
 .stat3 b{font-size:15px;color:#1f2937}.stat3 span{font-size:11px}
-input[type=range]{width:100%;accent-color:#9b0d14;margin:10px 0}
+input[type=range]{width:100%;accent-color:#341539;margin:10px 0}
 .termrow{display:flex;flex-wrap:wrap;gap:8px}
-.termbtn{flex:1;min-width:30%;padding:11px 0;border:1px solid #9b0d14;border-radius:8px;background:#fff;color:#9b0d14;font:700 13px inherit;cursor:pointer}
-.termbtn.on{background:#9b0d14;color:#fff}
+.termbtn{flex:1;min-width:30%;padding:11px 0;border:1px solid #341539;border-radius:8px;background:#fff;color:#341539;font:700 13px inherit;cursor:pointer}
+.termbtn.on{background:#341539;color:#fff}
 
 .stbadge{display:inline-block;background:var(--r2);color:#fff;font-weight:700;font-size:11px;letter-spacing:.03em;padding:6px 12px;border-radius:8px}
 .stbadge.rej{background:#6b7280}
 .stbadge.done{background:#16a34a}
-.latest{display:inline-block;margin-top:6px;background:#fde8d8;color:var(--r2);font-weight:700;font-size:12px;padding:5px 12px;border-radius:99px}
+.latest{display:inline-block;margin-top:6px;background:#ece3ef;color:var(--r2);font-weight:700;font-size:12px;padding:5px 12px;border-radius:99px}
 .descbox{border:1px dashed #cbd5e1;border-radius:8px;padding:12px;color:#6b7280;font-size:13px;min-height:20px;background:#fafafa}
 .kvline{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #f0f0f0;font-size:13.5px}.kvline:last-of-type{border:0}
 .steps{display:flex;align-items:flex-start;margin:14px 0 4px}
 .step{display:flex;flex-direction:column;align-items:center;flex:none;width:60px}
 .step .dot{width:26px;height:26px;border-radius:50%;background:#fff3;border:2px solid #fff8;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;font-weight:700}
-.step.done .dot{background:#f2b84b;border-color:#f2b84b;color:#5a0a12}
+.step.done .dot{background:#f2b84b;border-color:#f2b84b;color:#341539}
 .step .lbl{font-size:11px;color:inherit;margin-top:6px;text-align:center;opacity:.9}
 .line{flex:1;height:2px;background:#fff5;margin-top:13px}.line.done{background:#f2b84b}
 .timelinebox{background:var(--g);color:#fff;border-radius:12px;padding:14px}
@@ -191,7 +191,7 @@ function walletLoanCard(a){return `<div class="card"><div style="display:flex;ju
  <div class="kvline"><span class="mute">Repayment per installment</span><b>${pesoWhole(repaySchedule(a)[0])}</b></div></div>`}
 function loanPageCard(a){return `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><span class="mute">Order: ${a.order_no||'—'}</span>${statusBadge(a)}</div>
  <div class="stat3" style="margin:12px 0"><div><b>${a.annual_rate}%</b><br><span class="mute">Interest/Mo</span></div><div><b>${a.term_months}</b><br><span class="mute">Months</span></div><div><b>${peso(a.amount)}</b><br><span class="mute">Amount</span></div></div>
- <div style="display:flex;gap:10px"><button class="btn" style="background:#f2b84b;color:#5a0a12;flex:1" onclick="go('contract')">View Contract</button><button class="btn" style="background:#d99a3b;color:#fff;flex:1" onclick="openModal('loanDetails')">Loan Details</button></div>${DEMO&&a.status==='pending'?`<button class="btn alt" style="margin-top:10px" onclick="demoApprove()">Demo: approve this application</button>`:''}${DEMO&&a.status==='approved'?`<button class="btn alt" style="margin-top:10px" onclick="demoDisburse()">Demo: mark as disbursed (sent to bank)</button>`:''}</div>`}
+ <div style="display:flex;gap:10px"><button class="btn" style="background:#f2b84b;color:#341539;flex:1" onclick="go('contract')">View Contract</button><button class="btn" style="background:#d99a3b;color:#fff;flex:1" onclick="openModal('loanDetails')">Loan Details</button></div>${DEMO&&a.status==='pending'?`<button class="btn alt" style="margin-top:10px" onclick="demoApprove()">Demo: approve this application</button>`:''}${DEMO&&a.status==='approved'?`<button class="btn alt" style="margin-top:10px" onclick="demoDisburse()">Demo: mark as disbursed (sent to bank)</button>`:''}</div>`}
 let MODAL=null;function openModal(n){MODAL=n;render()}function closeModal(){MODAL=null;render()}
 function modalHTML(){if(!MODAL)return'';
  if(MODAL==='loanDetails'){const a=ME.applications[0];if(!a)return'';
@@ -214,9 +214,9 @@ function modalHTML(){if(!MODAL)return'';
   <div class="nfhd">Notifications<button onclick="closeModal()">✕</button></div>
   <div class="nflist">${NOTIFS.length?NOTIFS.map(n=>`<div class="nfcard"><div class="nfhead"><span class="nficon"></span><span class="nfapp">Assistant Support</span><span class="nftime">${timeAgo(n.created_at)}</span></div><div class="nfmsg">${n.message}</div></div>`).join(''):'<p class="mute" style="margin:16px 4px">No notifications yet.</p>'}</div></div></div>`}
  if(MODAL==='withdrawOk'){
-  return `<div class="modalbg" style="display:block;padding:0" onclick="closeWithdrawOk()"><div id="okpop" class="modalcard" style="position:fixed;left:16px;right:16px;top:70px;max-width:none;height:200px;display:flex;flex-direction:column;background:#f2b84b;color:#5a0a12;text-align:center;box-shadow:0 6px 24px #0004" onclick="event.stopPropagation()">
+  return `<div class="modalbg" style="display:block;padding:0" onclick="closeWithdrawOk()"><div id="okpop" class="modalcard" style="position:fixed;left:16px;right:16px;top:70px;max-width:none;height:200px;display:flex;flex-direction:column;background:#f2b84b;color:#341539;text-align:center;box-shadow:0 6px 24px #0004" onclick="event.stopPropagation()">
   <div class="modalbody" style="flex:1;display:flex;align-items:center;justify-content:center;padding:14px 22px"><p style="margin:0;font-weight:700;font-size:15px;line-height:1.6">Withdrawal is processing.<br>Please check in Withdrawal Status.</p></div>
-  <div class="modalft" style="justify-content:center;background:#fff"><button style="color:#5a0a12;font-weight:800;font-size:16px;padding:16px" onclick="closeWithdrawOk()">OK</button></div></div></div>`}
+  <div class="modalft" style="justify-content:center;background:#fff"><button style="color:#341539;font-weight:800;font-size:16px;padding:16px" onclick="closeWithdrawOk()">OK</button></div></div></div>`}
  return ''}
 async function doWithdraw(){try{await api('/withdraw',{method:'POST',body:{amount:$('#mwa').value,pin:$('#mwc').value}});await load();MODAL='withdrawOk';render()}catch(e){$('#mwerr').textContent=e.message}}
 // Makes the "Withdrawal is processing" popup cover exactly the account-balance card at the top of the Wallet page.
