@@ -304,9 +304,8 @@ function checkingModal(){
   <div class="photorow" id="photorow">${photo('front','Front')}${photo('back','Back')}${photo('selfie','Selfie')}</div>
   <div id="upmsg" class="msgline"></div>
 
-  <div class="section">Address & Loan Purpose</div>
-  <div class="row2"><div class="field"><label>Living (Home Address)</label><input id="ck_addr" value="${esc(per.home_address||'')}"></div>
-  <div class="field"><label>Use of Loan</label><input id="ck_purpose" placeholder="Purpose of Apply Loan" value="${esc(per.purpose||'')}"></div></div>
+  <div class="section">Address</div>
+  <div class="field"><label>Living (Home Address)</label><input id="ck_addr" value="${esc(per.home_address||'')}"></div>
 
   <div class="section">Emergency Contact</div>
   <div class="row2"><div class="field"><label>Company Name</label><input id="ck_company" value="${esc(per.company||'')}"></div>
@@ -340,7 +339,7 @@ async function saveChecking(id){
  try{
   await api(`/admin/members/${id}/checking`,{method:'PUT',body:JSON.stringify({
    id:{id_no:$('#ck_idno').value.trim(),name:$('#ck_name').value.trim()},
-   personal:{home_address:$('#ck_addr').value.trim(),purpose:$('#ck_purpose').value.trim(),company:$('#ck_company').value.trim(),
+   personal:{home_address:$('#ck_addr').value.trim(),company:$('#ck_company').value.trim(),
     position:$('#ck_position').value.trim(),current_address:$('#ck_curaddr').value.trim(),salary:$('#ck_salary').value.trim(),
     family_name:$('#ck_f1name').value.trim(),family_rel:$('#ck_f1rel').value.trim(),family_phone:$('#ck_f1phone').value.trim(),
     emerg_name:$('#ck_f2name').value.trim(),emerg_rel:$('#ck_f2rel').value.trim(),emerg_phone:$('#ck_f2phone').value.trim()},
